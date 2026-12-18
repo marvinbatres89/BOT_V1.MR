@@ -46,6 +46,8 @@ import {
   derivTrade
 } from "./deriv-trade.js";
 
+import "./money-manager.js";
+
 /* ==========================================
    VERSIONES
    ========================================== */
